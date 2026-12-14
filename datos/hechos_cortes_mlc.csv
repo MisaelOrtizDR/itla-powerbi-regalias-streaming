@@ -1,3 +1,3 @@
 fecha_corte,etiqueta_corte,regalias_procesadas_usd_millones,regalias_distribuidas_usd_millones,tasa_emparejamiento_global,tasa_distribucion_global,id_region,id_fuente,tipo_dato,nota
-2025-11-20,Corte Ex Parte USCO (20-nov-2025),4100.0,3471.0,0.919,0.848,R0,F1,Medido,"Más de 4,100 M USD procesados y 3,471 M USD distribuidos (3,210 M blanket + 261 M voluntarias)"
-2026-03-31,Cierre Informe Anual 2025 (mar-2026),4420.41,3739.08,0.919,0.854,R0,F3,Medido,"4,170.52 M recaudados blanket + 249.88 M voluntarias; 3,489.20 M distribuidos blanket + 249.88 M voluntarias"
+2025-11-20,Corte Ex Parte USCO (20-nov-2025),4100.0,3471.0,0.919,0.848,R0,F1,Medido,"F1: 'más de' $4.1 bn procesados (cifra mínima) y $3,471 M distribuidos (3,210 blanket + 261 voluntarias)"
+2026-03-31,Cierre Informe Anual 2025 (mar-2026),4420.41,3739.08,0.919,0.854,R0,F3,Derivado,"Derivado F3: blanket recaudado 4,170.52 + voluntarias 249.88; distribuido 3,489.20 + 249.88"
