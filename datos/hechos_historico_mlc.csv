@@ -1,0 +1,5 @@
+id_registro,fecha_corte,periodo_uso,concepto,valor_usd_millones,id_region,id_fuente,tipo_dato,nota
+H1,2021-02-15,2007-2020,Transferencia inicial bruta de los DSPs (feb. 2021),424.3848,R0,F2,Medido,Monto original transferido por DSPs en febrero 2021 antes de ajustes Phono III
+H2,2025-11-20,2007-2020,Total transferido ajustado por los DSPs,397.2864,R0,F2,Medido,Total neto tras ajuste CRB Phonorecords III (-29.61 M USD en feb. 2024)
+H3,2025-11-20,2007-2020,Emparejado histórico acumulado (aprox.),317.0,R0,F1,Medido,Casi 317 M USD (~79%) identificados en el corte del 20-nov-2025
+H4,2025-11-20,2007-2020,Distribuido a titulares (aprox.),228.36,R0,F1,Medido,228.36 M USD (>57.5%) efectivamente pagados a titulares al corte 2025-11-20

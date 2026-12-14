@@ -1,0 +1,16 @@
+fecha_anio,anio_uso,motivo_retencion,monto_retenido_usd_millones,id_region,id_fuente,tipo_dato,nota
+2021-12-31,2021,No emparejadas (sin obra identificada),40.8487,R0,F3,Medido,Unmatched royalties held 2021 Usage
+2021-12-31,2021,No reclamadas (obra sin titular registrado),39.4775,R0,F3,Medido,Unclaimed royalties held 2021 Usage
+2021-12-31,2021,En disputa legal o revisión,1.5828,R0,F3,Medido,Royalties in dispute 2021 Usage
+2022-12-31,2022,No emparejadas (sin obra identificada),48.7257,R0,F3,Medido,Unmatched royalties held 2022 Usage
+2022-12-31,2022,No reclamadas (obra sin titular registrado),42.3396,R0,F3,Medido,Unclaimed royalties held 2022 Usage
+2022-12-31,2022,En disputa legal o revisión,3.4776,R0,F3,Medido,Royalties in dispute 2022 Usage
+2023-12-31,2023,No emparejadas (sin obra identificada),76.5589,R0,F3,Medido,Unmatched royalties held 2023 Usage
+2023-12-31,2023,No reclamadas (obra sin titular registrado),62.6828,R0,F3,Medido,Unclaimed royalties held 2023 Usage
+2023-12-31,2023,En disputa legal o revisión,7.761,R0,F3,Medido,Royalties in dispute 2023 Usage
+2024-12-31,2024,No emparejadas (sin obra identificada),87.1791,R0,F3,Medido,Unmatched royalties held 2024 Usage
+2024-12-31,2024,No reclamadas (obra sin titular registrado),59.3119,R0,F3,Medido,Unclaimed royalties held 2024 Usage
+2024-12-31,2024,En disputa legal o revisión,7.2932,R0,F3,Medido,Royalties in dispute 2024 Usage
+2025-12-31,2025,No emparejadas (sin obra identificada),108.1197,R0,F3,Medido,Unmatched royalties held 2025 Usage
+2025-12-31,2025,No reclamadas (obra sin titular registrado),65.2904,R0,F3,Medido,Unclaimed royalties held 2025 Usage
+2025-12-31,2025,En disputa legal o revisión,7.363,R0,F3,Medido,Royalties in dispute 2025 Usage

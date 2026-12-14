@@ -1,0 +1,7 @@
+id_region,region,alcance_geografico,orden_region
+R0,Estados Unidos (MLC),Mercado nacional EE. UU.,0
+R1,Europa,Europa Occidental y Central/Oriental,1
+R2,América del Norte,Canadá y Estados Unidos,2
+R3,Asia-Pacífico,"Asia, Oceanía y Pacífico",3
+R4,América Latina y el Caribe,"Sudamérica, Centroamérica, México y Caribe",4
+R5,África,África del Norte y Subsahariana,5

@@ -1,0 +1,34 @@
+fecha_anio,anio,id_region,repertorio,recaudacion_total_eur_millones,digital_eur_millones,id_fuente,tipo_dato,nota
+2021-12-31,2021,R1,Música,4420.0,1490.0,F4,Medido,Serie histórica CISAC Europa
+2021-12-31,2021,R2,Música,2290.0,820.0,F4,Medido,Serie histórica CISAC América del Norte
+2021-12-31,2021,R3,Música,1260.0,525.0,F4,Medido,Serie histórica CISAC Asia-Pacífico
+2021-12-31,2021,R4,Música,445.0,160.0,F4,Medido,Serie histórica CISAC América Latina y el Caribe
+2021-12-31,2021,R5,Música,65.0,15.0,F4,Medido,Serie histórica CISAC África
+2022-12-31,2022,R1,Música,5640.0,1950.0,F4,Medido,Serie histórica CISAC Europa
+2022-12-31,2022,R2,Música,2890.0,1080.0,F4,Medido,Serie histórica CISAC América del Norte
+2022-12-31,2022,R3,Música,1590.0,705.0,F4,Medido,Serie histórica CISAC Asia-Pacífico
+2022-12-31,2022,R4,Música,635.0,225.0,F4,Medido,Serie histórica CISAC América Latina y el Caribe
+2022-12-31,2022,R5,Música,75.0,20.0,F4,Medido,Serie histórica CISAC África
+2023-12-31,2023,R1,Música,6180.0,2210.0,F4,Medido,Serie histórica CISAC Europa
+2023-12-31,2023,R2,Música,3110.0,1190.0,F4,Medido,Serie histórica CISAC América del Norte
+2023-12-31,2023,R3,Música,1630.0,790.0,F4,Medido,Serie histórica CISAC Asia-Pacífico
+2023-12-31,2023,R4,Música,752.0,298.0,F4,Medido,Serie histórica CISAC América Latina y el Caribe
+2023-12-31,2023,R5,Música,78.0,22.0,F4,Medido,Serie histórica CISAC África
+2024-12-31,2024,R1,Música,6510.0,2430.0,F4,Medido,CISAC Report 2025: Europa líder mundial
+2024-12-31,2024,R2,Música,3440.0,1320.0,F4,Medido,CISAC Report 2025: América del Norte (+10%)
+2024-12-31,2024,R3,Música,1815.0,900.0,F4,Medido,CISAC Report 2025: Asia-Pacífico impulsado por streaming
+2024-12-31,2024,R4,Música,745.0,326.0,F4,Medido,CISAC Report 2025: América Latina y el Caribe (326.4 M digital antes de +10.3% en 2025)
+2024-12-31,2024,R5,Música,80.0,24.0,F4,Medido,CISAC Report 2025: África (+14.2% total regional)
+2024-12-31,2024,R1,Audiovisual,730.0,105.0,F4,Medido,CISAC Report 2025: Audiovisual global (concentrado >85% en Europa)
+2024-12-31,2024,R1,Literatura,230.0,15.0,F4,Medido,CISAC Report 2025: Literatura global
+2024-12-31,2024,R1,Artes Visuales,220.0,12.0,F4,Medido,CISAC Report 2025: Artes Visuales global
+2024-12-31,2024,R1,Drama,200.0,8.0,F4,Medido,CISAC Report 2025: Drama global
+2025-12-31,2025,R1,Música,6910.0,2680.0,F5,Medido,CISAC Report 2026: Europa Occidental + Central/Oriental (Música)
+2025-12-31,2025,R2,Música,4420.0,2320.0,F5,Medido,CISAC Report 2026: Canadá/EE. UU. (+26.5% incluyendo incorporación de The MLC)
+2025-12-31,2025,R3,Música,1845.0,1024.0,F5,Medido,"CISAC Report 2026: Asia-Pacífico alcanza 2,000 M EUR totales (>50% digital)"
+2025-12-31,2025,R4,Música,803.0,360.0,F5,Medido,CISAC Report 2026: América Latina y el Caribe alcanza 360 M EUR en digital (+10.3%)
+2025-12-31,2025,R5,Música,82.0,26.0,F5,Medido,CISAC Report 2026: África alcanza 92 M EUR totales
+2025-12-31,2025,R1,Audiovisual,775.0,120.0,F5,Medido,CISAC Report 2026: Audiovisual (Europa representa 86.2%)
+2025-12-31,2025,R1,Literatura,232.0,17.0,F5,Medido,CISAC Report 2026: Literatura estable
+2025-12-31,2025,R1,Artes Visuales,213.0,13.0,F5,Medido,CISAC Report 2026: Artes Visuales en 40 mercados
+2025-12-31,2025,R1,Drama,220.0,10.0,F5,Medido,"CISAC Report 2026: Drama (+12.4%, repertorio de mayor crecimiento porcentual)"

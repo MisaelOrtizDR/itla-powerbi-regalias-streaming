@@ -1,0 +1,4 @@
+id_escenario,escenario,tasa_referencia,criterio_referencia,id_fuente,tipo_dato,nota
+E1,Referencia madura (6.1% no emparejado uso 2021),0.061,1 - 93.9% tasa de emparejamiento alcanzada en uso 2021 tras 4 años de reprocesamiento,F3,Escenario ilustrativo,No es dato medido global; sirve como piso de referencia tras reproceso
+E2,Escenario base inicial (8.1% no emparejado global MLC),0.081,1 - 91.9% tasa global de emparejamiento reportada por The MLC ante la USCO (20-nov-2025),F1,Escenario ilustrativo,Valor inicial por defecto del parámetro what-if Tasa Escenario
+E3,Techo de referencia (15.0% brecha total de distribución),0.15,"Aproximación a 1 - 84.8% (15.2%) que incluye obras no emparejadas, no reclamadas y en disputa",F1,Escenario ilustrativo,Límite superior del deslizador what-if (0.0% a 15.0%)
